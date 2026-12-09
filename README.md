@@ -15,6 +15,9 @@ npm run dev
 npm run build
 ```
 
-## Content notes
+## Content and launch checklist
 
-The current page uses clearly marked photo placeholders. Replace them with approved original school photographs and confirm official admissions/contact details before launch. The site links to the school's Instagram profile for updates and enquiries.
+- The site uses clearly marked photo placeholders. Replace them with school-approved original photographs before launch.
+- Confirm official admissions details, phone number, email address, address/map pin, school timings and academic information with the school office before publishing.
+- The Instagram link currently points to the school's profile for updates and enquiries.
+- The visual identity uses the existing navy and warm-gold palette; the redesign adds an FAQ interaction, clearer section hierarchy, accessibility focus states and social-sharing metadata.
